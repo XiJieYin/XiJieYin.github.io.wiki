@@ -1,12 +1,12 @@
 
 ## WIKI 导航
 
-##### [首页](/XiJieYin/amWiki/wiki)
-
-##### 学习amWiki
-- **学习markdown**
-
-##### 文档示范
+##### [首页](/XiJieYin/XiJieYin/wiki)
+- [ElasticStack](?file=./../ElasticStack/ElasticStack.md)
+    -  [ElasticSearch](?file=./../ElasticStack/ElasticSearch.md)
+    -  [Logstash](?file=./../ElasticStack/Logstash.md)
+    -  [Kibana](?file=./../ElasticStack/Kibana.md)
+    -  [Beats](?file=./../ElasticStack/Beats.md)
 
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
