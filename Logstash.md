@@ -40,7 +40,7 @@ vim first-pipeline.conf
 
 配置文件：
 
-```json
+```
 #配置监听所有发送到logstash（端口5044） 的beats的消息
 input {
         beats {
