@@ -1,6 +1,6 @@
 # 如何使程序正常运行
 
-```flowchat
+```flowChat
 st=>start: 接取代码（clone）
 e=>end: 提交远程
 op1=>operation: coding
